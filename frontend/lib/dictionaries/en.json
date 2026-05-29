@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Home",
+    "tutors": "Tutors",
+    "getStarted": "Get Started",
+    "menu": "Menu"
+  },
+  "hero": {
+    "headline": "Find the perfect tutor to accelerate your learning",
+    "subheadline": "Learnova connects students with experienced tutors across a wide range of subjects. Browse profiles, compare ratings, and book sessions in minutes.",
+    "cta": "Find Tutors"
+  },
+  "tutors": {
+    "title": "Browse Tutors",
+    "subtitle": "Discover qualified tutors ready to help you succeed",
+    "searchPlaceholder": "Search by name or subject...",
+    "filterBySubject": "Subject",
+    "filterByPrice": "Price Range",
+    "filterByRating": "Minimum Rating",
+    "clearFilters": "Clear All",
+    "noResults": "No tutors found. Try adjusting your search or filters.",
+    "perHour": "/hr"
+  },
+  "profile": {
+    "bookSession": "Book Session",
+    "subjects": "Subjects",
+    "rating": "Rating",
+    "experience": "Experience",
+    "yearsExperience": "years of experience",
+    "availability": "Availability",
+    "noAvailability": "No availability for this period",
+    "readMore": "Read more",
+    "bio": "About"
+  },
+  "booking": {
+    "title": "Book a Session",
+    "selectSlot": "Select a time slot",
+    "confirmBooking": "Confirm Booking",
+    "bookingConfirmed": "Booking Confirmed",
+    "bookingDetails": "Your session has been booked successfully"
+  },
+  "footer": {
+    "description": "Learnova connects students with qualified tutors for personalized learning. Find your perfect match and start growing today.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "copyright": "© {year} Learnova. All rights reserved."
+  },
+  "languages": {
+    "az": "Azərbaycan",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "common": {
+    "back": "Back",
+    "notFound": "Page not found",
+    "loading": "Loading..."
+  },
+  "auth": {
+    "loginTitle": "Sign In to Learnova",
+    "loginSubtitle": "Access your account and continue learning",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Join the Learnova community and start learning",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "example@mail.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "••••••••",
+    "confirmPasswordLabel": "Confirm Password",
+    "roleLabel": "Login Type",
+    "roleStudent": "Student",
+    "roleTeacher": "Tutor / Teacher",
+    "roleAdmin": "System Administrator",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "signInButton": "Sign In",
+    "signUpButton": "Complete Registration",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "registerTeacherPrompt": "Want to join as a tutor?",
+    "subjectLabel": "Subject Specialty",
+    "experienceLabel": "Experience (years)",
+    "fullNameLabel": "Full Name",
+    "fullNamePlaceholder": "Farid Mammadov"
+  },
+  "dashboard": {
+    "student": {
+      "welcome": "Welcome back",
+      "stats": {
+        "hours": "Hours Learned",
+        "lessons": "Bookings",
+        "points": "Total Points (XP)",
+        "tutors": "Active Tutors"
+      },
+      "nextLesson": "Next Lesson",
+      "noNextLesson": "No scheduled lessons.",
+      "myTutors": "My Tutors",
+      "viewAll": "View all",
+      "tasks": "Homework & Goals",
+      "quickActions": "Quick Actions",
+      "findTutor": "Find New Tutor",
+      "schedule": "My Schedule",
+      "homeworks": "Homework",
+      "chat": "Chat"
+    },
+    "teacher": {
+      "welcome": "Hello",
+      "stats": {
+        "earnings": "Monthly Earnings",
+        "hours": "Lessons Taught",
+        "rating": "Rating",
+        "students": "Active Students"
+      },
+      "requests": "New Lesson Requests",
+      "noRequests": "No new requests.",
+      "schedule": "Weekly Schedule",
+      "earningsChart": "Earnings Trend",
+      "students": "My Students",
+      "accept": "Accept",
+      "reject": "Decline",
+      "statusApproved": "Approved",
+      "statusRejected": "Declined"
+    },
+    "admin": {
+      "welcome": "System Admin",
+      "stats": {
+        "users": "Total Users",
+        "tutors": "Active Tutors",
+        "revenue": "Platform Revenue",
+        "sessions": "Total Lessons"
+      },
+      "verifications": "New Tutor Applications",
+      "noVerifications": "No pending applications.",
+      "activityLog": "System Activity Log",
+      "performance": "Platform Growth Graph",
+      "approve": "Approve",
+      "reject": "Reject"
+    }
+  },
+  "landing": {
+    "hero": {
+      "journey": "Discover your journey",
+      "title": "Discover 4500+ Courses from top Instructors Around the World",
+      "desc": "Take your learning organization to the next level. Who will share their knowledge to people around the world.",
+      "cta": "View all courses",
+      "topRated": "Top Rated",
+      "instructors": "Instructors",
+      "studentsEnrolled": "More than 21,100+ students enrolled."
+    },
+    "categories": {
+      "title": "Explore Our Top Categories",
+      "subtitle": "Categories"
+    },
+    "courses": {
+      "title": "Discover World's Best Courses",
+      "subtitle": "Courses",
+      "viewAll": "View All",
+      "lessons": "Lessons",
+      "viewDetails": "View Details"
+    },
+    "features": {
+      "skill": "Learn with skills over 2,420 courses",
+      "cert": "Earn certificates and degrees",
+      "anywhere": "Learn from anywhere, any time"
+    },
+    "whyUs": {
+      "title": "Why Students Choose Us for Gain Their Knowledge",
+      "desc": "Helping employees gain skills and providing career development offers a front seat to business priorities but workspace better right now.",
+      "f1": "Free for physically handicapped",
+      "f2": "Easy to enroll courses",
+      "f3": "Course certificate for particular course",
+      "moreBtn": "More about us"
+    },
+    "testimonials": {
+      "title": "What Students Think and Say About Eduman"
+    },
+    "banners": {
+      "tutorTitle": "Start from today",
+      "tutorDesc": "Become an instructor and spread your knowledge",
+      "tutorBtn": "View details",
+      "studentTitle": "Discover your gain",
+      "studentDesc": "Keep your skilled centers of excellence competitive",
+      "studentBtn": "Browse courses"
+    },
+    "transform": {
+      "title": "Transform Your Life Through Education",
+      "desc": "Helping employees gain skills and providing career development offers a front seat to business priorities but workspace better right now.",
+      "btn": "Watch how to start"
+    }
+  }
+}

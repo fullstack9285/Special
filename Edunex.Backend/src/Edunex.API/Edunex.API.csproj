@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Edunex.Core\Edunex.Core.csproj" />
+    <ProjectReference Include="..\Edunex.Infrastructure\Edunex.Infrastructure.csproj" />
+    <ProjectReference Include="..\Edunex.Services\Edunex.Services.csproj" />
+    <ProjectReference Include="..\Edunex.SignalR\Edunex.SignalR.csproj" />
+  </ItemGroup>
+
+</Project>

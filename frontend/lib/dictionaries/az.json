@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Ana səhifə",
+    "tutors": "Repetitorlar",
+    "getStarted": "Başla",
+    "menu": "Menyu"
+  },
+  "hero": {
+    "headline": "Tələbələri ən yaxşı repetitorlarla birləşdiririk",
+    "subheadline": "Learnova ilə istənilən fənn üzrə peşəkar repetitorlar tapın, dərsləri planlaşdırın və biliklərinizi artırın.",
+    "cta": "Repetitorları kəşf et"
+  },
+  "tutors": {
+    "searchPlaceholder": "Ad və ya fənn üzrə axtar...",
+    "filterBySubject": "Fənnə görə",
+    "filterByPrice": "Qiymətə görə",
+    "filterByRating": "Reytinqə görə",
+    "clearFilters": "Filtrləri sıfırla",
+    "noResults": "Heç bir repetitor tapılmadı. Axtarış meyarlarını dəyişməyə çalışın.",
+    "perHour": "saat",
+    "title": "Repetitorlar",
+    "subtitle": "Sizə uyğun peşəkar repetitoru tapın"
+  },
+  "profile": {
+    "bookSession": "Dərs sifariş et",
+    "subjects": "Fənlər",
+    "rating": "Reytinq",
+    "experience": "Təcrübə",
+    "yearsExperience": "il təcrübə",
+    "availability": "Mövcudluq",
+    "noAvailability": "Bu dövr üçün boş vaxt yoxdur",
+    "readMore": "Daha çox oxu",
+    "bio": "Haqqında"
+  },
+  "booking": {
+    "selectSlot": "Vaxt seçin",
+    "confirmBooking": "Sifarişi təsdiqlə",
+    "bookingConfirmed": "Sifariş təsdiqləndi",
+    "bookingDetails": "Sifariş detalları",
+    "title": "Dərs sifarişi"
+  },
+  "footer": {
+    "description": "Learnova — tələbələri peşəkar repetitorlarla birləşdirən müasir təhsil platforması.",
+    "product": "Məhsul",
+    "company": "Şirkət",
+    "legal": "Hüquqi",
+    "copyright": "© {year} Learnova. Bütün huquqlar qorunur."
+  },
+  "languages": {
+    "az": "Azərbaycan",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "common": {
+    "back": "Geri",
+    "notFound": "Səhifə tapılmadı",
+    "loading": "Yüklənir..."
+  },
+  "auth": {
+    "loginTitle": "Learnova-ya Giriş",
+    "loginSubtitle": "Hesabınıza daxil olun və öyrənməyə davam edin",
+    "registerTitle": "Qeydiyyatdan keç",
+    "registerSubtitle": "Learnova icmasına qoşulun və öyrənməyə başlayın",
+    "emailLabel": "E-poçt ünvanı",
+    "emailPlaceholder": "numune@mail.com",
+    "passwordLabel": "Şifrə",
+    "passwordPlaceholder": "••••••••",
+    "confirmPasswordLabel": "Şifrəni təsdiqləyin",
+    "roleLabel": "Giriş növü",
+    "roleStudent": "Tələbə / Şagird",
+    "roleTeacher": "Tutor / Repetitor",
+    "roleAdmin": "Sistem Administratoru",
+    "rememberMe": "Məni yadda saxla",
+    "forgotPassword": "Şifrəni unutmusunuz?",
+    "signInButton": "Daxil ol",
+    "signUpButton": "Qeydiyyatı tamamla",
+    "noAccount": "Hesabınız yoxdur?",
+    "hasAccount": "Artıq hesabınız var?",
+    "registerTeacherPrompt": "Repetitor kimi qoşulmaq istəyirsiniz?",
+    "subjectLabel": "Fənn ixtisası",
+    "experienceLabel": "Təcrübə (illərlə)",
+    "fullNameLabel": "Ad və Soyad",
+    "fullNamePlaceholder": "Fərid Məmmədov"
+  },
+  "dashboard": {
+    "student": {
+      "welcome": "Xoş gəldin",
+      "stats": {
+        "hours": "Öyrənilən Saat",
+        "lessons": "Sifarişlər",
+        "points": "Ümumi Xal (XP)",
+        "tutors": "Aktiv Repetitorlar"
+      },
+      "nextLesson": "Növbəti Dərs",
+      "noNextLesson": "Planlaşdırılmış dərs yoxdur.",
+      "myTutors": "Mənim Repetitorlarım",
+      "viewAll": "Hamısına bax",
+      "tasks": "Ev Tapşırıqları və Məqsədlər",
+      "quickActions": "Tez-tez istifadə olunanlar",
+      "findTutor": "Yeni Repetitor Tap",
+      "schedule": "Cədvəlim",
+      "homeworks": "Ev tapşırıqları",
+      "chat": "Söhbət / Çat"
+    },
+    "teacher": {
+      "welcome": "Salam",
+      "stats": {
+        "earnings": "Aylıq Qazanc",
+        "hours": "Keçirilən Dərslər",
+        "rating": "Reytinq",
+        "students": "Aktiv Tələbələr"
+      },
+      "requests": "Yeni Dərs Müraciətləri",
+      "noRequests": "Yeni müraciət yoxdur.",
+      "schedule": "Həftəlik Dərs Cədvəli",
+      "earningsChart": "Qazanc Dinamikası",
+      "students": "Tələbələrim",
+      "accept": "Qəbul et",
+      "reject": "İmtina et",
+      "statusApproved": "Təsdiqləndi",
+      "statusRejected": "İmtina edildi"
+    },
+    "admin": {
+      "welcome": "Sistem Admini",
+      "stats": {
+        "users": "Cəmi İstifadəçi",
+        "tutors": "Aktiv Repetitor",
+        "revenue": "Platforma Gəliri",
+        "sessions": "Ümumi Dərslər"
+      },
+      "verifications": "Yeni Repetitor Müraciətləri",
+      "noVerifications": "Gözləyən müraciət yoxdur.",
+      "activityLog": "Sistem Aktivlik Jurnalı",
+      "performance": "Platformanın İnkişaf Qrafiki",
+      "approve": "Təsdiqlə",
+      "reject": "Rədd et"
+    }
+  },
+  "landing": {
+    "hero": {
+      "journey": "Səyahətini kəşf et",
+      "title": "Dünyanın ən yaxşı müəllimlərindən 4500-dən çox kurs kəşf edin",
+      "desc": "Öyrənmə təşkilatınızı növbəti səviyyəyə qaldırın. Dünyadakı insanlarla biliklərini bölüşəcəklər.",
+      "cta": "Bütün kurslara bax",
+      "topRated": "Ən Yüksək",
+      "instructors": "Müəllimlər",
+      "studentsEnrolled": "21,100-dən çox şagird qeydiyyatdan keçib."
+    },
+    "categories": {
+      "title": "Ən populyar kateqoriyaları kəşf edin",
+      "subtitle": "Kateqoriyalar"
+    },
+    "courses": {
+      "title": "Dünyanın ən yaxşı kurslarını kəşf edin",
+      "subtitle": "Kurslar",
+      "viewAll": "Hamısına bax",
+      "lessons": "Dərs",
+      "viewDetails": "Detallara bax"
+    },
+    "features": {
+      "skill": "2,420-dən çox kursla bacarıq qazanın",
+      "cert": "Sertifikat və dərəcələr əldə edin",
+      "anywhere": "İstənilən yerdə, istənilən vaxt öyrənin"
+    },
+    "whyUs": {
+      "title": "Tələbələr bilik əldə etmək üçün niyə bizi seçirlər",
+      "desc": "İşçilərin bacarıq qazanmasına kömək etmək və karyera inkişafı təklif etmək biznes prioritetlərində ön sıralarda yer alır.",
+      "f1": "Fiziki məhdudiyyətli şəxslər üçün pulsuz",
+      "f2": "Kurslara asan qeydiyyat",
+      "f3": "Müvafiq kurs üçün sertifikat",
+      "moreBtn": "Bizim haqqımızda daha çox"
+    },
+    "testimonials": {
+      "title": "Tələbələr Learnova haqqında nə düşünürlər"
+    },
+    "banners": {
+      "tutorTitle": "Bu gündən başlayın",
+      "tutorDesc": "Müəllim olun və biliklərinizi paylaşın",
+      "tutorBtn": "Detallara bax",
+      "studentTitle": "Qazancınızı kəşf edin",
+      "studentDesc": "Bacarıqlı mükəmməllik mərkəzlərinizi rəqabətədavamlı saxlayın",
+      "studentBtn": "Kursları araşdır"
+    },
+    "transform": {
+      "title": "Təhsil vasitəsilə həyatınızı dəyişdirin",
+      "desc": "İşçilərin bacarıq qazanmasına kömək etmək və karyera inkişafı təklif etmək biznes prioritetlərində ön sıralarda yer alır.",
+      "btn": "Necə başlamaq lazımdır?"
+    }
+  }
+}
