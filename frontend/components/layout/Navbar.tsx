@@ -8,6 +8,7 @@ import {
   Search, ShoppingCart, BookOpen, Globe
 } from "lucide-react";
 import { LanguageSwitcher } from "../features/LanguageSwitcher";
+import { NotificationBell } from "../features/NotificationBell";
 
 interface NavbarProps {
   lang: string;
@@ -18,6 +19,7 @@ export function Navbar({ lang, dictionary }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [categoryMenuOpen, setCategoryMenuOpen] = useState(false);
   const [dashboardMenuOpen, setDashboardMenuOpen] = useState(false);
+  const [isAuthenticated, setIsAuthenticated] = useState(false);
   
   const categoryRef = useRef<HTMLDivElement>(null);
   const dashboardRef = useRef<HTMLDivElement>(null);
@@ -71,6 +73,11 @@ export function Navbar({ lang, dictionary }: NavbarProps) {
     setCategoryMenuOpen(false);
     setDashboardMenuOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const token = localStorage.getItem("token");
+    setIsAuthenticated(!!token);
+  }, []);
 
   function isActive(href: string): boolean {
     if (href === `/${lang}`) {
@@ -200,6 +207,9 @@ export function Navbar({ lang, dictionary }: NavbarProps) {
               1
             </span>
           </Link>
+
+          {/* Notification Bell (authenticated only) */}
+          {isAuthenticated && <NotificationBell lang={lang} />}
 
           {/* Multilingual Switcher */}
           <LanguageSwitcher currentLang={lang} currentPath={pathname} />
